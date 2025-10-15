@@ -1,0 +1,15 @@
+{
+  "frame": {
+    "name": "MemeCoin Pulse",
+    "homeUrl": "https://memecoinpulse.xyz",
+    "iconUrl": "https://memecoinpulse.xyz/icon.png",
+    "version": "next",
+    "webhookUrl": "https://api.memecoinpulse.xyz/webhook/farcaster",
+    "splashImageUrl": "https://memecoinpulse.xyz/splash.png",
+    "splashBackgroundColor": "#0A0A0A"
+  },
+  "accountAssociation": {
+    "header": "Connect your Farcaster account to MemeCoin Pulse for personalized insights and exclusive features.",
+    "payload": "memecoinpulse.xyz"
+  }
+}
